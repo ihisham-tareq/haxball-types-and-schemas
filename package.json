@@ -3,6 +3,6 @@
     "json-schema-to-typescript": "17.0.2"
   },
   "scripts": {
-    "generate:types": "json2ts -i schemas/ -o types/generated/"
+    "generate:types": "json2ts -i schemas/ -o types/generated/ --imports"
   }
 }
