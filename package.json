@@ -1,8 +1,54 @@
 {
+  "name": "haxball-types-and-schemas",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Hisham Tareq",
+  "description": "TypeScript definitions and JSON Schemas for HaxBall room APIs.",
+  "types": "./index.d.ts",
+  "homepage": "https://github.com/ihisham-tareq/haxball-types-and-schemas#readme",
+  "bugs": {
+    "url": "https://github.com/ihisham-tareq/haxball-types-and-schemas/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ihisham-tareq/haxball-types-and-schemas.git"
+  },
+  "keywords": [
+    "haxball",
+    "typescript",
+    "types",
+    "json-schema",
+    "schemas"
+  ],
   "devDependencies": {
     "json-schema-to-typescript": "17.0.2"
   },
   "scripts": {
     "generate:types": "json2ts -i schemas/ -o types/generated/ --imports"
-  }
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts"
+    },
+    "./types": {
+      "types": "./types/index.d.ts"
+    },
+    "./collision-flags-schema": "./schemas/collision-flags.schema.json",
+    "./disc-properties-object-schema": "./schemas/disc-properties-object.schema.json",
+    "./geo-location-schema": "./schemas/geo-location.schema.json",
+    "./input-flags-schema": "./schemas/input-flags.schema.json",
+    "./player-join-object-schema": "./schemas/player-join-object.schema.json",
+    "./player-object-schema": "./schemas/player-object.schema.json",
+    "./position-schema": "./schemas/position.schema.json",
+    "./room-config-object-schema": "./schemas/room-config-object.schema.json",
+    "./scores-object-schema": "./schemas/scores-object.schema.json",
+    "./team-id-schema": "./schemas/team.schema.json"
+  },
+  "files": [
+    "index.d.ts",
+    "types/",
+    "schemas/",
+    "README.md",
+    "LICENSE"
+  ]
 }
