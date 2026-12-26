@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "DiscPropertiesObject",
+  "description": "DiscPropertiesObject holds information about a game physics disc.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#discpropertiesobject",
+  "properties": {
+    "x": {
+      "type": "number",
+      "description": "The x coordinate of the disc's position."
+    },
+    "y": {
+      "type": "number",
+      "description": "The y coordinate of the disc's position."
+    },
+    "xspeed": {
+      "type": "number",
+      "description": "The x coordinate of the disc's speed vector."
+    },
+    "yspeed": {
+      "type": "number",
+      "description": "The y coordinate of the disc's speed vector."
+    },
+    "xgravity": {
+      "type": "number",
+      "description": "The x coordinate of the disc's gravity vector."
+    },
+    "ygravity": {
+      "type": "number",
+      "description": "The y coordinate of the disc's gravity vector."
+    },
+    "radius": {
+      "type": "number",
+      "description": "The disc's radius."
+    },
+    "bCoeff": {
+      "type": "number",
+      "description": "The disc's bouncing coefficient."
+    },
+    "invMass": {
+      "type": "number",
+      "description": "The inverse of the disc's mass."
+    },
+    "color": {
+      "type": "integer",
+      "description": "The disc's color expressed as an integer (0xFF0000 is red, 0x00FF00 is green, 0x0000FF is blue, -1 is transparent)."
+    },
+    "cMask": {
+      "type": "integer",
+      "description": "The disc's collision mask (Represents what groups the disc can collide with)."
+    },
+    "cGroup": {
+      "type": "integer",
+      "description": "The disc's collision groups."
+    }
+  },
+  "required": [
+    "x",
+    "y",
+    "xspeed",
+    "yspeed",
+    "xgravity",
+    "ygravity",
+    "radius",
+    "bCoeff",
+    "invMass",
+    "color",
+    "cMask",
+    "cGroup"
+  ]
+}

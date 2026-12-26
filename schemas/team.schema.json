@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "The ID of a team.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#teamid",
+  "title": "TeamID",
+  "type": "integer",
+  "enum": [
+    0,
+    1,
+    2
+  ]
+}

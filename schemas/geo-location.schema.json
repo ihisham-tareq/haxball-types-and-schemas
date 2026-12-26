@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GeoLocation",
+  "type": "object",
+  "description": "GeoLocation override for the room.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#geo--code-string-lat--float-lon--float",
+  "properties": {
+    "code": {
+      "type": "string",
+      "description": "The **ISO 3166-1 alpha-2** country code.",
+      "pattern": "^[a-zA-Z]{2}$",
+      "minLength": 2,
+      "maxLength": 2
+    },
+    "lat": {
+      "type": "number",
+      "description": "The latitude in **decimal degrees**."
+    },
+    "lon": {
+      "type": "number",
+      "description": "The longitude in **decimal degrees**."
+    }
+  },
+  "required": [
+    "code"
+  ]
+}

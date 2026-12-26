@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InputFlags",
+  "description": "Object filled with the input bits constants that compose the `input` player property.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#inputflagsobject",
+  "type": "object",
+  "properties": {
+    "up": {
+      "type": "integer",
+      "const": 1,
+      "description": "Represents the input bit for the \"up\" key."
+    },
+    "down": {
+      "type": "integer",
+      "const": 2,
+      "description": "Represents the input bit for the \"down\" key."
+    },
+    "left": {
+      "type": "integer",
+      "const": 4,
+      "description": "Represents the input bit for the \"left\" key."
+    },
+    "right": {
+      "type": "integer",
+      "const": 8,
+      "description": "Represents the input bit for the \"right\" key."
+    },
+    "kick": {
+      "type": "integer",
+      "const": 16,
+      "description": "Represents the input bit for the \"kick\" key."
+    }
+  },
+  "required": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "kick"
+  ]
+}

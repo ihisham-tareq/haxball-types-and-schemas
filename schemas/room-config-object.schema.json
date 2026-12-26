@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RoomConfigObject",
+  "description": "RoomConfig is passed to `HBInit` to configure the room, all values are optional.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#roomconfigobject",
+  "type": "object",
+  "properties": {
+    "roomName": {
+      "type": "string",
+      "description": "The name of the room.",
+      "default": "Headless Room"
+    },
+    "playerName": {
+      "type": "string",
+      "description": "The name for the host player.",
+      "default": "Host"
+    },
+    "password": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The password for the room (no password if ommited).",
+      "default": null
+    },
+    "maxPlayers": {
+      "type": "integer",
+      "description": "Max number of players the room accepts.",
+      "default": 12,
+      "minimum": 2,
+      "maximum": 30
+    },
+    "public": {
+      "type": "boolean",
+      "default": false,
+      "description": "If true the room will appear in the room list.\n\n Default value is `false`."
+    },
+    "geo": {
+      "$ref": "./geo-location.schema.json"
+    },
+    "token": {
+      "type": "string",
+      "description": "A token used to skip the reCAPTCHA challenge.\n\nThe token can be obtained from [here](https://www.haxball.com/headlesstoken).\n\n**Tokens expire after a few minutes.**"
+    },
+    "noPlayer": {
+      "type": "boolean",
+      "default": false,
+      "description": "If `true`, the room player list will be empty.\n\nThe default value is `false` for backwards compatibility, but it is recommended to set this to `true`.\n\n**Warning! When an event is caused by the host, the `byPlayer` argument will be `null`. Make sure to check for `null` values.**"
+    }
+  }
+}

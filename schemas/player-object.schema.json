@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlayerObject",
+  "description": "PlayerObject holds information about a player.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#playerobject",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "The id of the player, each player that joins the room gets a unique id that will never change.",
+      "type": "integer"
+    },
+    "name": {
+      "description": "The name of the player.",
+      "type": "string"
+    },
+    "team": {
+      "title": "PlayerTeam",
+      "$ref": "./team.schema.json"
+    },
+    "admin": {
+      "type": "boolean",
+      "description": "Whether the player has admin rights."
+    },
+    "position": {
+      "$ref": "./position.schema.json",
+      "title": "PlayerPosition",
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "input": {
+      "type": "integer",
+      "description": "The player's current input state (which keys are pressed)."
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "team",
+    "admin",
+    "position",
+    "input"
+  ]
+}

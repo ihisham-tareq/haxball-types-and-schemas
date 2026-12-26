@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CollisionFlags",
+  "description": "Object filled with the collision flags constants that compose the `cMask` and `cGroup` disc properties.\n\n[Read more about collision flags here.](https://github.com/haxball/haxball-issues/wiki/Collision-Flags)\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#collisionflags",
+  "type": "object",
+  "properties": {
+    "ball": {
+      "type": "integer",
+      "const": 1,
+      "description": "This is the default collision group of the ball."
+    },
+    "red": {
+      "type": "integer",
+      "const": 2,
+      "description": "This layer is automatically added to players of the red team."
+    },
+    "blue": {
+      "type": "integer",
+      "const": 4,
+      "description": "This layer is automatically added to players of the blue team."
+    },
+    "redKO": {
+      "type": "integer",
+      "const": 8,
+      "description": "This layer represents kickoff barriers that become active during kickOff for the red team."
+    },
+    "blueKO": {
+      "type": "integer",
+      "const": 16,
+      "description": "This layer represents kickoff barriers that become active during kickOff for the blue team."
+    },
+    "wall": {
+      "type": "integer",
+      "const": 32,
+      "description": "This is the default collision group for vertexes segments and planes."
+    },
+    "all": {
+      "type": "integer",
+      "const": 63,
+      "description": "Represents a set including `ball`, `red`, `blue`, `redKO`, `blueKO`, and `wall`."
+    },
+    "kick": {
+      "type": "integer",
+      "const": 64,
+      "description": "Objects with this flag in their `cGroup` will become kickable by the players."
+    },
+    "score": {
+      "type": "integer",
+      "const": 128,
+      "description": "Objects with this flag in their `cGroup` will score goals if they cross a goal line."
+    },
+    "c0": {
+      "type": "integer",
+      "const": 268435456,
+      "description": "Has no special meaning and can be used for any purpose."
+    },
+    "c1": {
+      "type": "integer",
+      "const": 536870912,
+      "description": "Has no special meaning and can be used for any purpose."
+    },
+    "c2": {
+      "type": "integer",
+      "const": 1073741824,
+      "description": "Has no special meaning and can be used for any purpose."
+    },
+    "c3": {
+      "type": "integer",
+      "const": 2147483648,
+      "description": "Has no special meaning and can be used for any purpose."
+    }
+  },
+  "required": [
+    "ball",
+    "red",
+    "blue",
+    "redKO",
+    "blueKO",
+    "wall",
+    "all",
+    "kick",
+    "score",
+    "c0",
+    "c1",
+    "c2",
+    "c3"
+  ]
+}

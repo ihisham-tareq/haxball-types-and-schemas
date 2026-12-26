@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlayerJoinObject",
+  "description": "PlayerObject returned only by the onPlayerJoin event.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#playerobject",
+  "allOf": [
+    {
+      "$ref": "./player-object.schema.json"
+    }
+  ],
+  "properties": {
+    "auth": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The player's public ID. Players can view their own ID's [here](https://www.haxball.com/playerauth).\n\nThe public ID is useful to validate that a player is who he claims to be, but can't be used to verify that a player isn't someone else.\n\nWhich means it's useful for implementing user accounts, but not useful for implementing a banning system.\n\nCan be `null` if the ID validation fails."
+    },
+    "conn": {
+      "type": "string",
+      "description": "A string that uniquely identifies the player's connection, if two players join using the same network this string will be equal."
+    }
+  },
+  "required": [
+    "auth",
+    "conn"
+  ]
+}

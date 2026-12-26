@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "ScoresObject",
+  "description": "ScoresObject holds information relevant to the current game scores.\n\n@see https://github.com/haxball/haxball-issues/wiki/Headless-Host#scoresobject",
+  "properties": {
+    "red": {
+      "type": "integer",
+      "description": "The number of goals scored by the red team."
+    },
+    "blue": {
+      "type": "integer",
+      "description": "The number of goals scored by the blue team."
+    },
+    "time": {
+      "type": "number",
+      "description": "The number of seconds elapsed.\n\n**Seconds don't advance while the game is paused.**"
+    },
+    "scoreLimit": {
+      "type": "integer",
+      "description": "The score limit for the game."
+    },
+    "timeLimit": {
+      "type": "number",
+      "description": "The time limit for the game."
+    }
+  },
+  "required": [
+    "red",
+    "blue",
+    "time",
+    "scoreLimit",
+    "timeLimit"
+  ]
+}
