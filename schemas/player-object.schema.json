@@ -13,7 +13,6 @@
       "type": "string"
     },
     "team": {
-      "title": "PlayerTeam",
       "$ref": "./team.schema.json"
     },
     "admin": {
@@ -22,7 +21,6 @@
     },
     "position": {
       "$ref": "./position.schema.json",
-      "title": "PlayerPosition",
       "type": [
         "object",
         "null"
